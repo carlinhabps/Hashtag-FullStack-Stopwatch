@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Orbitron:wght@400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 10px;
+  font-family: "Raleway", "Roboto";
+
+  scroll-behavior: smooth;
+  scroll-padding-top: 10rem;
+
+  --primary-color: #310d20;
+  --primary-shade: #5f0f40;
+  --secondary-color: #0f4c5c;
+  --secondary-shade: #2a6a79;
+  --color: #171219;
+  --bg: #adadad;
+}
+
+@media (max-width: 768px) {
+  :root {
+    font-size: 6px;
+  }
+}
+
+@media (max-width: 425px) {
+  :root {
+    font-size: 4px;
+  }
+}
+
+button {
+  all: unset;
+  /*! CUIDADO COM ESSA CONFIGURAÇÃO, DESABILITA TUDOOOO, INCLUSIVE OS MOOVIMENTOS DE SELEÇÃO */
+
+  cursor: pointer;
+  border: 0.2rem solid var(--secondary-shade);
+  padding: 0.8rem 1.2rem;
+  border-radius: 1rem;
+  background-color: var(--primary-color);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+button:hover {
+  background-color: var(--primary-shade);
+  color: var(--color);
+}
+
+button.secondary-button {
+  background-color: var(--secondary-color);
+}
+
+button.secondary-button:hover {
+  background-color: var(--secondary-shade);
+}
+
+button:focus {
+  border-color: var(--color);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100dvh;
+  background-color: var(--bg);
+  font-size: 4rem;
+}
+
+#stopwatch-wrapper {
+  background-color: var(--color);
+  padding: 1.6rem;
+  border-radius: 1rem;
+
+  justify-items: center;
+}
+
+#stopwatch-display {
+  color: var(--bg);
+  font-size: 10rem;
+  font-family: "Major Mono Display", "Orbitron";
+
+  margin: 5rem 3rem 10rem 3rem;
+
+  text-align: center;
+}
+
+.button-box {
+  margin: 1rem 0 0.5rem 0;
+
+  display: flex;
+  gap: 3rem;
+}
